@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Optional: Use Roboto from Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="container">
+    <h1>Todo App</h1>
+    <div class="error-message"></div>
+    <form onsubmit="event.preventDefault();">
+      <input
+        type="text"
+        id="todoInput"
+        class="todo-input"
+        placeholder="Enter a task..."
+      />
+      <button id="addBtn" class="add-btn">Add Task</button>
+    </form>
+    <ul id="todoList" class="todo-list"></ul>
+    <div id="pagination" class="pagination"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
